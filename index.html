@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON AURÉLIA — Haute Parfumerie | Premium Parfyumeriya Do‘koni</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <!-- Preloader (#40) -->
+  <div id="luxury-preloader">
+    <div class="preloader-monogram">
+      <svg width="42" height="42" viewBox="0 0 64 64" fill="none">
+        <path d="M32 6L46 24L32 58L18 24L32 6Z" stroke="#C9A96E" stroke-width="2" />
+        <circle cx="32" cy="24" r="5" stroke="#E2C285" stroke-width="1.5" />
+      </svg>
+    </div>
+    <div class="preloader-brand">MAISON AURÉLIA</div>
+  </div>
+
+  <!-- Top Promo Bar (#61) -->
+  <div class="top-promo-bar text-center">
+    <div class="container">
+      <span data-i18n="promoBar">MAXSUS TAKLIF: "AURELIA15" PROMO-KODI BILAN 15% CHEGIRMA • BEPUL YETKAZIB BERISH</span>
+    </div>
+  </div>
+
+  <!-- Navbar (#6, #7, #46, #64) -->
+  <nav class="navbar navbar-expand-lg navbar-luxury sticky-top">
+    <div class="container">
+      <a class="brand-logo" href="index.html">
+        <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect x="4" y="4" width="56" height="56" rx="28" stroke="#C9A96E" stroke-width="1.5" />
+          <path d="M32 14L44 46H38.5L35.8 38H28.2L25.5 46H20L32 14ZM29.7 33.5H34.3L32 25.5L29.7 33.5Z" fill="#C9A96E" />
+        </svg>
+        <div class="brand-wordmark">
+          <span class="title">AURÉLIA</span>
+          <span class="subtitle">Haute Parfumerie</span>
+        </div>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 d-lg-none">
+        <button class="nav-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-label="Cart">
+          <i class="bi bi-bag"></i>
+          <span class="nav-badge cart-count">0</span>
+        </button>
+        <button class="navbar-toggler border-0 text-warning" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+          <i class="bi bi-list fs-2"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#hero" data-i18n="navHome">Bosh sahifa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#catalog" data-i18n="navCatalog">Katalog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#showcase" data-i18n="navPremium">Premium</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gifts" data-i18n="navGifts">Sovg‘alar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#brands" data-i18n="navBrands">Brendlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navContact">Aloqa</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2">
+          <div class="lang-switcher me-2">
+            <button class="lang-btn active" data-lang="uz">UZ</button>
+            <button class="lang-btn" data-lang="ru">RU</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <a href="account.html" class="nav-icon-btn" title="Personal Account"><i class="bi bi-person"></i></a>
+          <a href="admin.html" class="nav-icon-btn" title="Admin Panel"><i class="bi bi-shield-lock"></i></a>
+          <button class="nav-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#wishlistOffcanvas" title="Wishlist">
+            <i class="bi bi-heart"></i>
+            <span class="nav-badge wishlist-count">0</span>
+          </button>
+          <button class="nav-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" title="Cart">
+            <i class="bi bi-bag"></i>
+            <span class="nav-badge cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Offcanvas Menu (#46) -->
+  <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="mobileMenu">
+    <div class="offcanvas-header border-bottom border-secondary">
+      <h5 class="offcanvas-title font-serif text-warning">MAISON AURÉLIA</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-3">
+      <div class="lang-switcher align-self-start mb-2">
+        <button class="lang-btn active" data-lang="uz">UZ</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="#hero" class="text-white fs-5" data-bs-dismiss="offcanvas" data-i18n="navHome">Bosh sahifa</a>
+      <a href="#catalog" class="text-white fs-5" data-bs-dismiss="offcanvas" data-i18n="navCatalog">Katalog</a>
+      <a href="#showcase" class="text-white fs-5" data-bs-dismiss="offcanvas" data-i18n="navPremium">Premium</a>
+      <a href="#gifts" class="text-white fs-5" data-bs-dismiss="offcanvas" data-i18n="navGifts">Sovg‘alar</a>
+      <a href="#brands" class="text-white fs-5" data-bs-dismiss="offcanvas" data-i18n="navBrands">Brendlar</a>
+      <a href="#contact" class="text-white fs-5" data-bs-dismiss="offcanvas" data-i18n="navContact">Aloqa</a>
+      <hr class="border-secondary" />
+      <a href="account.html" class="btn btn-outline-gold w-100"><i class="bi bi-person me-2"></i><span data-i18n="navAccount">Kabinet</span></a>
+      <a href="admin.html" class="btn btn-gold w-100"><i class="bi bi-shield-lock me-2"></i><span data-i18n="navAdmin">Admin</span></a>
+    </div>
+  </div>
+
+  <!-- Hero Section with Parallax (#8, #37) -->
+  <section id="hero" class="hero-section">
+    <div class="hero-parallax-bg" id="heroParallax"></div>
+    <div class="container hero-content">
+      <div class="row">
+        <div class="col-lg-7">
+          <span class="hero-eyebrow" data-i18n="heroEyebrow">HAUTE PARFUMERIE • PARIS & TASHKENT</span>
+          <h1 class="hero-title" data-i18n="heroTitle">Oltin va Qora <span>Hashamat</span> Nafasi</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Dunyo bo‘ylab eng sara nish va lyuks parfyumeriya uylarining 100% original atirlari. Har bir tomchida abadiy nafislik.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#catalog" class="btn btn-gold" data-i18n="heroBtnExplore">Kolleksiyani ko‘rish</a>
+            <a href="#showcase" class="btn btn-outline-gold" data-i18n="heroBtnShowcase">Premium Taqdimot</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num" data-i18n="statOriginal">100% Original</div>
+              <div class="hero-stat-label" data-i18n="statOriginalSub">Rasmiy kafolat</div>
+            </div>
+            <div>
+              <div class="hero-stat-num" data-i18n="statBrands">25+ Brendlar</div>
+              <div class="hero-stat-label" data-i18n="statBrandsSub">Fransiya va Italiya</div>
+            </div>
+            <div>
+              <div class="hero-stat-num" data-i18n="statClients">12,000+ Mijoz</div>
+              <div class="hero-stat-label" data-i18n="statClientsSub">Mamnun xaridorlar</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories (#10, #11, #12) -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-eyebrow" data-i18n="catEyebrow">KATEGORIYALAR</span>
+        <h2 class="section-title" data-i18n="catTitle">O‘zingizga Mos Iforni Tanlang</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 reveal">
+          <div class="category-card category-jump" data-cat="men">
+            <img src="assets/images/perfume-oud.jpg" alt="Erkaklar atirlari" />
+            <div class="category-overlay">
+              <span class="cat-tag">POUR HOMME</span>
+              <h3 data-i18n="catMen">Erkaklar Atirlari</h3>
+              <p class="small text-light opacity-75 mb-0" data-i18n="catMenSub">Kuchli ud, charm va yog‘och notalari</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="category-card category-jump" data-cat="women">
+            <img src="assets/images/perfume-rose.jpg" alt="Ayollar atirlari" />
+            <div class="category-overlay">
+              <span class="cat-tag">POUR FEMME</span>
+              <h3 data-i18n="catWomen">Ayollar Atirlari</h3>
+              <p class="small text-light opacity-75 mb-0" data-i18n="catWomenSub">Nafis atirgul, yasmin va amber</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="category-card category-jump" data-cat="unisex">
+            <img src="assets/images/perfume-unisex.jpg" alt="Unisex atirlar" />
+            <div class="category-overlay">
+              <span class="cat-tag">COLLECTION MIXTE</span>
+              <h3 data-i18n="catUnisex">Unisex Atirlar</h3>
+              <p class="small text-light opacity-75 mb-0" data-i18n="catUnisexSub">Chegarasiz zamonaviy kompozitsiyalar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotional Banners (#9, #61) -->
+  <section class="pb-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6 reveal">
+          <div class="promo-banner-dark p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge-new mb-3 d-inline-block">VIP PROMO: LUXURY20</span>
+              <h3 class="font-serif fs-1 mb-2">$250+ Xaridga 20% Chegirma</h3>
+              <p class="text-beige opacity-75 mb-4">Premium nish kolleksiyamizdan buyurtma bering va maxsus oltin qadoqlashga ega bo‘ling.</p>
+            </div>
+            <div>
+              <a href="#catalog" class="btn btn-gold">Hozir foydalanish</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <div class="promo-banner-beige p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge-luxury mb-3 d-inline-block">COFFRET EDITION</span>
+              <h3 class="font-serif fs-1 mb-2">Eksklyuziv Sovg‘a To‘plamlari</h3>
+              <p class="opacity-75 mb-4">Yaqinlaringiz uchun hashamatli qutida ikki flakon va sayohat atomayzeri.</p>
+            </div>
+            <div>
+              <a href="#gifts" class="btn btn-noir">To‘plamlarni ko‘rish</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Catalog (#16-#28, #58) -->
+  <section id="catalog" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-eyebrow" data-i18n="catalogEyebrow">EKSKLYUZIV KATALOG</span>
+        <h2 class="section-title" data-i18n="catalogTitle">Saralangan Parfyumeriya Kolleksiyasi</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+
+      <!-- Search, Category, Brand & Sort Controls -->
+      <div class="card border-0 shadow-sm p-3 p-md-4 mb-4 reveal" style="background: var(--white); border: 1px solid var(--border-light) !important;">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-4">
+            <div class="input-group">
+              <span class="input-group-text bg-transparent border-end-0"><i class="bi bi-search"></i></span>
+              <input type="text" id="searchInput" class="form-control border-start-0" data-i18n-placeholder="searchPlaceholder" placeholder="Atir nomi, brend yoki nota bo‘yicha qidirish..." />
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <select id="brandFilter" class="form-select">
+              <option value="all" data-i18n="allBrands">Barcha brendlar</option>
+            </select>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <select id="sortSelect" class="form-select">
+              <option value="featured" data-i18n="sortFeatured">Tavsiya etilgan</option>
+              <option value="price-asc" data-i18n="sortLowHigh">Narx: Arzondan qimmatga</option>
+              <option value="price-desc" data-i18n="sortHighLow">Narx: Qimmatdan arzonga</option>
+              <option value="rating" data-i18n="sortRating">Yuqori reyting</option>
+            </select>
+          </div>
+          <div class="col-lg-2 text-lg-end">
+            <span class="small text-muted" id="catalogCount">0 ta mahsulot</span>
+          </div>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mt-3" id="categoryFilters">
+          <button class="btn btn-sm btn-noir filter-pill active" data-cat="all" data-i18n="filterAll">Barchasi</button>
+          <button class="btn btn-sm btn-outline-dark filter-pill" data-cat="men" data-i18n="filterMen">Erkaklar</button>
+          <button class="btn btn-sm btn-outline-dark filter-pill" data-cat="women" data-i18n="filterWomen">Ayollar</button>
+          <button class="btn btn-sm btn-outline-dark filter-pill" data-cat="unisex" data-i18n="filterUnisex">Unisex</button>
+          <button class="btn btn-sm btn-outline-dark filter-pill" data-cat="gift" data-i18n="filterGift">Sovg‘a to‘plamlari</button>
+          <button class="btn btn-sm btn-outline-dark filter-pill" data-cat="new" data-i18n="filterNew">Yangi kelganlar</button>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="row g-4" id="catalogGrid"></div>
+    </div>
+  </section>
+
+  <!-- Animated Premium Showcase Presentation (#13, #65) -->
+  <section id="showcase" class="showcase-section section-padding">
+    <div class="showcase-glow"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <div class="showcase-bottle-frame">
+            <img id="showcaseImg" src="assets/images/perfume-oud.jpg" alt="Oud Royal Impérial" />
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <span class="section-eyebrow text-warning" data-i18n="showcaseEyebrow">MAXSUS TAQDIMOT</span>
+          <h2 class="section-title text-white" id="showcaseTitle" data-i18n="showcaseTitle">Oud Royal Impérial — Cheklangan Nashr</h2>
+          <div class="gold-divider"></div>
+          <p class="text-beige opacity-75 mb-4" id="showcaseDesc" data-i18n="showcaseDesc">
+            Kambodja udi, za’faron va qora amberning 24% ekstrakt konsentratsiyasi. Har bir flakon raqamlangan va qo‘lda qadoqlangan.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mb-4" id="showcaseNotes">
+            <span class="note-chip"><i class="bi bi-stars text-warning"></i> Top: Saffron & Bergamot</span>
+            <span class="note-chip"><i class="bi bi-flower1 text-warning"></i> Heart: Cambodian Oud</span>
+            <span class="note-chip"><i class="bi bi-droplet-fill text-warning"></i> Base: Black Amber</span>
+          </div>
+          <div class="d-flex flex-wrap gap-2 mb-4">
+            <button class="btn btn-sm btn-outline-gold showcase-switch active" data-id="oud-royal-imperial">01. Oud Royal</button>
+            <button class="btn btn-sm btn-outline-gold showcase-switch" data-id="rose-de-lumiere">02. Rose de Lumière</button>
+            <button class="btn btn-sm btn-outline-gold showcase-switch" data-id="velours-noir-extrait">03. Velours Noir</button>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <a id="showcaseLink" href="product.html?id=oud-royal-imperial" class="btn btn-gold" data-i18n="viewDetails">Batafsil</a>
+            <button id="showcaseAddCart" class="btn btn-outline-gold" data-id="oud-royal-imperial" data-i18n="addToCart">Savatchaga</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals (#14) -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 reveal">
+        <div>
+          <span class="section-eyebrow" data-i18n="newEyebrow">YANGI KELGANLAR</span>
+          <h2 class="section-title mb-0" data-i18n="newTitle">Mavsumning Eng So‘nggi Premyeralari</h2>
+        </div>
+        <a href="#catalog" class="btn btn-outline-dark btn-sm">Barchasini ko‘rish</a>
+      </div>
+      <div class="row g-4" id="newArrivalsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Recommended For Him & Her (#59) -->
+  <section class="section-padding" style="background: var(--beige);">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-eyebrow" data-i18n="recEyebrow">TAVSIYA ETILADI</span>
+        <h2 class="section-title" data-i18n="recTitle">Erkaklar va Ayollar Uchun Maxsus Tanlov</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+      <div class="row g-4" id="recommendedGrid"></div>
+    </div>
+  </section>
+
+  <!-- Gift Sets (#60) -->
+  <section id="gifts" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-eyebrow" data-i18n="giftEyebrow">HASHAMATLI SOVG‘ALAR</span>
+        <h2 class="section-title" data-i18n="giftTitle">Sovg‘a To‘plamlari va Kofretlar</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6 reveal">
+          <img src="assets/images/gift-set.jpg" alt="Luxury Gift Set" class="img-fluid rounded shadow-lg" />
+        </div>
+        <div class="col-lg-6 reveal" id="giftSetsGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Famous Brands (#15, #41) -->
+  <section id="brands" class="section-padding bg-white">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-eyebrow" data-i18n="brandsEyebrow">HAMKOR BRENDLAR</span>
+        <h2 class="section-title" data-i18n="brandsTitle">Jahon Parfyumeriya Uylari</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+      <div class="row g-3" id="brandsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Parallax Authenticity Guarantee (#37, #56) -->
+  <section class="parallax-divider text-center">
+    <div class="container reveal">
+      <span class="section-eyebrow text-warning" data-i18n="authEyebrow">SIFAT KAFOLATI</span>
+      <h2 class="section-title text-white" data-i18n="authTitle">100% Original Mahsulot Kafolati</h2>
+      <p class="mx-auto text-beige mb-4" style="max-width: 680px;" data-i18n="authDesc">
+        Barcha atirlarimiz rasmiy distribyutorlardan keltiriladi, har bir qadoqda Batch-kod va himoya gologrammasi mavjud.
+      </p>
+      <div class="row g-3 justify-content-center mt-4">
+        <div class="col-md-3 col-6"><div class="p-3 border border-warning rounded"><i class="bi bi-patch-check fs-3 text-warning"></i><div class="small mt-2">Batch-Code Tekshiruvi</div></div></div>
+        <div class="col-md-3 col-6"><div class="p-3 border border-warning rounded"><i class="bi bi-truck fs-3 text-warning"></i><div class="small mt-2">Tezkor Yetkazish</div></div></div>
+        <div class="col-md-3 col-6"><div class="p-3 border border-warning rounded"><i class="bi bi-gift fs-3 text-warning"></i><div class="small mt-2">Premium Qadoqlash</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials (#42) -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-eyebrow" data-i18n="testimonialsEyebrow">MIJOZLAR FIKRI</span>
+        <h2 class="section-title" data-i18n="testimonialsTitle">Biz Haqimizda Mijozlarimiz</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 reveal">
+          <div class="testimonial-card">
+            <div class="text-warning mb-2">★★★★★</div>
+            <p class="fst-italic">"Oud Royal Impérial xarid qildim — qadoqlanishi, original batch-kodi va hidining turishi shunchaki a'lo darajada!"</p>
+            <strong class="d-block mt-3 font-serif fs-5">Azizbek R.</strong>
+            <span class="small text-muted">Toshkent • VIP Mijoz</span>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="testimonial-card">
+            <div class="text-warning mb-2">★★★★★</div>
+            <p class="fst-italic">"Turmush o‘rtog‘im uchun Rose de Lumière sovg‘a to‘plamini oldim. Yetkazib berish juda tez va nafis."</p>
+            <strong class="d-block mt-3 font-serif fs-5">Malika T.</strong>
+            <span class="small text-muted">Samarqand</span>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="testimonial-card">
+            <div class="text-warning mb-2">★★★★★</div>
+            <p class="fst-italic">"Telegram orqali buyurtma tasdiqlanishi bir daqiqa ham olmadi. Haqiqiy lyuks xizmat!"</p>
+            <strong class="d-block mt-3 font-serif fs-5">Dilshod N.</strong>
+            <span class="small text-muted">Toshkent</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ (#43) -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <span class="section-eyebrow" data-i18n="faqEyebrow">SAVOL VA JAVOBLAR</span>
+        <h2 class="section-title" data-i18n="faqTitle">Ko‘p So‘raladigan Savollar</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+      <div class="accordion mx-auto reveal" id="faqAccordion" style="max-width: 820px;">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Atirlar haqiqatan ham 100% originalmi?</button></h2>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">Ha, barcha mahsulotlar rasmiy Yevropa va Yaqin Sharq distribyutorlaridan keltiriladi. Har bir flakon qutisida tekshiriladigan seriya va Batch-kod mavjud.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Yetkazib berish qancha vaqt oladi?</button></h2>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">Toshkent shahri bo‘ylab 2–4 soat ichida, O‘zbekistonning boshqa viloyatlariga esa 1–2 ish kuni ichida yetkazib beriladi.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Promo-kodlardan qanday foydalanish mumkin?</button></h2>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">Savatcha oynasida yoki buyurtma berish sahifasida <code>AURELIA15</code> (15% chegirma) yoki <code>LUXURY20</code> (20% chegirma, $250+ xaridlar uchun) kodini kiriting.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section (#44) -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5 reveal">
+          <span class="section-eyebrow" data-i18n="contactEyebrow">BIZ BILAN BOG‘LANING</span>
+          <h2 class="section-title" data-i18n="contactTitle">Shaxsiy Parfyumeriya Maslahati</h2>
+          <div class="gold-divider"></div>
+          <p class="text-muted mb-4">O‘zingizga mos noyob iforni topishda yordam kerakmi? Parfyumeriya stilistlarimiz sizga bepul maslahat berishadi.</p>
+          <div class="d-flex flex-column gap-3">
+            <div><i class="bi bi-geo-alt text-warning me-2"></i> Tashkent City, Boulevard, Boutique #14</div>
+            <div><i class="bi bi-telephone text-warning me-2"></i> +998 (90) 123-45-67</div>
+            <div><i class="bi bi-envelope text-warning me-2"></i> concierge@maison-aurelia.uz</div>
+            <div><i class="bi bi-clock text-warning me-2"></i> Har kuni: 10:00 — 22:00</div>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal">
+          <form id="contactForm" class="card border-0 shadow-sm p-4 p-md-5">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input type="text" class="form-control" name="name" placeholder="Ismingiz" required />
+              </div>
+              <div class="col-md-6">
+                <input type="tel" class="form-control" name="phone" placeholder="+998 90 000 00 00" required />
+              </div>
+              <div class="col-12">
+                <input type="email" class="form-control" name="email" placeholder="Email (ixtiyoriy)" />
+              </div>
+              <div class="col-12">
+                <textarea class="form-control" name="message" rows="4" placeholder="Qaysi turdagi atirlarni yoqtirasiz?" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-gold w-100" data-i18n="sendMessage">Xabar yuborish</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (#45) -->
+  <footer class="luxury-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary">
+        <div class="col-lg-4">
+          <div class="brand-wordmark mb-3">
+            <span class="title">MAISON AURÉLIA</span>
+            <span class="subtitle">Haute Parfumerie</span>
+          </div>
+          <p class="small opacity-75">Dunyo bo‘ylab eng nufuzli parfyumeriya uylarining rasmiy va original kolleksiyasi. Hashamatli qadoq va tezkor yetkazib berish.</p>
+        </div>
+        <div class="col-lg-2 col-6">
+          <h5>Katalog</h5>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="#catalog">Erkaklar</a></li>
+            <li><a href="#catalog">Ayollar</a></li>
+            <li><a href="#catalog">Unisex</a></li>
+            <li><a href="#gifts">Sovg‘alar</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-6">
+          <h5>Mijozlar Uchun</h5>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="account.html">Shaxsiy kabinet</a></li>
+            <li><a href="checkout.html">Buyurtma berish</a></li>
+            <li><a href="admin.html">Admin panel</a></li>
+            <li><a href="#faqAccordion">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Ijtimoiy Tarmoqlar</h5>
+          <div class="d-flex gap-2">
+            <a href="#" class="nav-icon-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="nav-icon-btn"><i class="bi bi-telegram"></i></a>
+            <a href="#" class="nav-icon-btn"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center small opacity-50 pt-3">
+        © 2026 MAISON AURÉLIA. Barcha huquqlar himoyalangan.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Offcanvas (#23, #24, #25, #61) -->
+  <div class="offcanvas offcanvas-end offcanvas-luxury" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title font-serif" data-i18n="cartTitle">Sizning Savatchangiz</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsContainer" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="input-group input-group-sm mb-3">
+          <input type="text" id="cartPromoInput" class="form-control" data-i18n-placeholder="promoPlaceholder" placeholder="Promo-kod (masalan: AURELIA15)" />
+          <button class="btn btn-noir" id="applyCartPromoBtn" data-i18n="applyPromo">Qo‘llash</button>
+        </div>
+        <div id="cartPromoMsg" class="small mb-2"></div>
+        <div class="d-flex justify-content-between small mb-1">
+          <span data-i18n="subtotal">Oraliq summa</span>
+          <strong id="cartSubtotal">$0.00</strong>
+        </div>
+        <div class="d-flex justify-content-between small text-success mb-1" id="cartDiscountRow" style="display:none !important;">
+          <span data-i18n="discount">Chegirma</span>
+          <strong id="cartDiscount">-$0.00</strong>
+        </div>
+        <div class="d-flex justify-content-between fs-5 font-serif fw-bold mb-3">
+          <span data-i18n="total">Jami summa</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <a href="checkout.html" class="btn btn-gold w-100" data-i18n="checkoutBtn">Buyurtma berish</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Offcanvas (#29) -->
+  <div class="offcanvas offcanvas-end offcanvas-luxury" tabindex="-1" id="wishlistOffcanvas">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title font-serif" data-i18n="wishlistTitle">Sevimli Atirlar</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body" id="wishlistItemsContainer"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/data.js"></script>
+  <script src="./js/i18n.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

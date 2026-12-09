@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahsulot Tafsiloti — MAISON AURÉLIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-luxury sticky-top">
+    <div class="container">
+      <a class="brand-logo" href="index.html">
+        <svg width="36" height="36" viewBox="0 0 64 64" fill="none">
+          <rect x="4" y="4" width="56" height="56" rx="28" stroke="#C9A96E" stroke-width="1.5" />
+          <path d="M32 14L44 46H38.5L35.8 38H28.2L25.5 46H20L32 14ZM29.7 33.5H34.3L32 25.5L29.7 33.5Z" fill="#C9A96E" />
+        </svg>
+        <div class="brand-wordmark">
+          <span class="title">AURÉLIA</span>
+          <span class="subtitle">Haute Parfumerie</span>
+        </div>
+      </a>
+      <div class="d-flex align-items-center gap-2">
+        <div class="lang-switcher me-2">
+          <button class="lang-btn active" data-lang="uz">UZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="index.html#catalog" class="btn btn-sm btn-outline-gold">Katalog</a>
+        <a href="checkout.html" class="nav-icon-btn" title="Cart">
+          <i class="bi bi-bag"></i>
+          <span class="nav-badge cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <nav aria-label="breadcrumb" class="mb-4">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Bosh sahifa</a></li>
+        <li class="breadcrumb-item"><a href="index.html#catalog">Katalog</a></li>
+        <li class="breadcrumb-item active" id="crumbTitle">Atir</li>
+      </ol>
+    </nav>
+
+    <div class="row g-5 align-items-start" id="productDetailRoot">
+      <div class="col-lg-6">
+        <div class="detail-zoom-container" id="zoomContainer" title="Kattalashtirish uchun ustiga bosing">
+          <img id="detailImg" src="assets/images/perfume-oud.jpg" alt="Perfume" />
+        </div>
+        <div class="small text-muted mt-2 text-center">
+          <i class="bi bi-zoom-in me-1"></i> Sichqonchani olib boring yoki to‘liq kattalashtirish uchun bosing
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <span class="product-brand" id="detailBrandCountry">MAISON AURÉLIA • FRANCE</span>
+          <span class="badge-luxury">100% ORIGINAL</span>
+        </div>
+        <h1 class="font-serif display-5 fw-semibold mb-2" id="detailName">Oud Royal Impérial</h1>
+        <div class="mb-3 text-warning fw-semibold" id="detailRating">★ 4.9 (48 sharh)</div>
+
+        <div class="fs-2 font-serif fw-bold mb-3" id="detailPrice">$210.00</div>
+        <p class="text-muted mb-4" id="detailDesc"></p>
+
+        <!-- Volume Selector (#54, #55) -->
+        <div class="mb-4">
+          <label class="small text-uppercase fw-semibold letter-spacing-1 d-block mb-2">Hajmni tanlang (ml):</label>
+          <div class="d-flex gap-2" id="detailVolumes">
+            <button type="button" class="btn btn-outline-dark vol-btn" data-vol="30">30 ml</button>
+            <button type="button" class="btn btn-dark vol-btn active" data-vol="50">50 ml</button>
+            <button type="button" class="btn btn-outline-dark vol-btn" data-vol="100">100 ml</button>
+          </div>
+        </div>
+
+        <div class="d-flex flex-wrap gap-3 mb-4">
+          <div class="input-group" style="width: 130px;">
+            <button class="btn btn-outline-dark" type="button" id="qtyDec">-</button>
+            <input type="text" class="form-control text-center fw-bold" id="detailQty" value="1" readonly />
+            <button class="btn btn-outline-dark" type="button" id="qtyInc">+</button>
+          </div>
+          <button class="btn btn-gold flex-grow-1" id="detailAddCart"><i class="bi bi-bag-plus me-2"></i>Savatchaga qo‘shish</button>
+          <button class="btn btn-outline-dark" id="detailWishlist"><i class="bi bi-heart"></i></button>
+        </div>
+        <a href="checkout.html" class="btn btn-noir w-100 mb-4" id="buyNowBtn">Tezkor Buyurtma Berish</a>
+
+        <!-- Olfactory Pyramid (#52) -->
+        <h4 class="font-serif mb-3">Ifor Piramidasi (Olfactory Notes)</h4>
+        <div class="pyramid-tier">
+          <div class="small text-uppercase text-muted fw-bold">Yuqori notalar (Top Notes)</div>
+          <div id="notesTop" class="fw-medium"></div>
+        </div>
+        <div class="pyramid-tier">
+          <div class="small text-uppercase text-muted fw-bold">O‘rta notalar (Heart Notes)</div>
+          <div id="notesHeart" class="fw-medium"></div>
+        </div>
+        <div class="pyramid-tier">
+          <div class="small text-uppercase text-muted fw-bold">Asosiy notalar (Base Notes)</div>
+          <div id="notesBase" class="fw-medium"></div>
+        </div>
+
+        <!-- Original Guarantee (#56) -->
+        <div class="alert alert-light border border-warning mt-4 mb-0">
+          <div class="fw-semibold"><i class="bi bi-patch-check-fill text-warning me-2"></i>Original Mahsulot Kafolati</div>
+          <small class="text-muted">Zavod plyonkasi, tekshiriladigan Batch-kod va rasmiy distribyutor sertifikati bilan yetkaziladi.</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reviews Section (#57) -->
+    <section class="mt-5 pt-5 border-top">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <h3 class="font-serif mb-3">Sharh Qoldirish</h3>
+          <form id="reviewForm" class="card border-0 shadow-sm p-4">
+            <div class="mb-3">
+              <label class="form-label small">Ismingiz</label>
+              <input type="text" class="form-control" name="author" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label small">Baho (1–5)</label>
+              <select class="form-select" name="rating">
+                <option value="5">★★★★★ (5 — A'lo)</option>
+                <option value="4">★★★★☆ (4 — Yaxshi)</option>
+                <option value="3">★★★☆☆ (3 — O‘rtacha)</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small">Fikringiz</label>
+              <textarea class="form-control" name="comment" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold w-100">Sharhni yuborish</button>
+          </form>
+        </div>
+        <div class="col-lg-7">
+          <h3 class="font-serif mb-3">Mijozlar Sharhlari</h3>
+          <div id="reviewsList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox Modal (#31) -->
+  <div class="modal fade" id="imageLightboxModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark border border-warning">
+        <div class="modal-header border-0">
+          <h5 class="modal-title text-white font-serif" id="lightboxTitle"></h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center p-4">
+          <img id="lightboxImg" src="" alt="Zoomed Perfume" class="img-fluid rounded" style="max-height: 75vh;" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
